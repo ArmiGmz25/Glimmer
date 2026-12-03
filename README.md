@@ -7,7 +7,7 @@
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-> 🚧 **Proyecto en construcción.** Glimmer todavía no es usable: se está construyendo fase por fase como proyecto de aprendizaje de React. El roadmap de abajo muestra en qué punto va.
+> 🚧 **Proyecto en construcción.** Glimmer todavía no es usable: se está construyendo fase por fase. El roadmap de abajo muestra en qué punto va.
 
 ---
 
